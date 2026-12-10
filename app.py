@@ -3,7 +3,7 @@ import yfinance as yf
 import plotly.graph_objects as go
 import pandas as pd
 import numpy as np
-st.set_page_config(page_title="Stock Dashboard", layout="wide")
+st.set_page_config(page_title="Stock Dashboardses", layout="wide")
 st.title("📈 Real-Time Stock Market Dashboard")
 
 st.sidebar.header("Stock Settings")
